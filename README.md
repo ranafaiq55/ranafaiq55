@@ -53,3 +53,4 @@ I help create:
 I am open to professional collaboration and long-term remote opportunities.
 
 Connect with me on LinkedIn.
+https://www.linkedin.com/in/rana-faiq/
